@@ -27,22 +27,67 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
 
 ### 🚀 Featured Engineering Solutions & Projects
 
-<p>A curated showcase of my production web platforms, browser extensions, desktop software, and AI-powered utilities.</p>
+<p>A curated showcase of my production web platforms, live streaming &amp; academic ecosystems, 3D browser games, Chrome extensions, desktop software, and client-side AI utilities.</p>
 
-#### 🎮 Full-Stack & Cloud Platforms
+#### 🚀 Flagship Platforms & Streaming Ecosystems
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🎮 <a href="https://havocgaming.gt.tc/" target="_blank">Havoc Gaming Platform</a></h4>
-      <p>Real-time esports gaming ecosystem with live match tracking, tournament feeds, and a dark neon glassmorphism UI.</p>
+      <h4>⚡ <a href="https://www.epunmanula.com" target="_blank">Epun Manula — Portfolio Ecosystem</a></h4>
+      <p><sub><code>FLAGSHIP WEB PLATFORM</code> · <code>2026</code></sub></p>
+      <p>Cyberpunk-inspired developer portfolio &amp; creative production hub featuring real-time Supabase integration, liquid canvas shaders, an interactive AI assistant widget, dynamic sound design, and a custom admin dashboard.</p>
+      <p><sub><b>Stack:</b> <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code> · <code>Framer Motion</code> · <code>Three.js</code></sub></p>
+      <a href="https://www.epunmanula.com" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📺 <a href="https://tv.emmelabs.tech/" target="_blank">EmmE TV — Live Television Streaming</a></h4>
+      <p><sub><code>STREAMING PLATFORM</code> · <code>2026</code></sub></p>
+      <p>High-definition live television streaming web application under the EmmE Labs ecosystem. Watch Sri Lankan &amp; global broadcast channels with low-latency adaptive HLS playback and a dark cinema UI.</p>
+      <p><sub><b>Stack:</b> <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>HLS Streaming</code> · <code>EmmE Labs</code></sub></p>
+      <a href="https://tv.emmelabs.tech/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎓 <a href="https://dsehub.app/" target="_blank">DSE Hub — NIBM Student Academic Suite</a></h4>
+      <p><sub><code>ACADEMIC PWA</code> · <code>2026</code></sub></p>
+      <p>Installable Progressive Web App for NIBM Software Engineering &amp; Computing students uniting live lecture timetables with batch switching, a past paper vault, syllabus handbooks, and 10 interactive CS developer tools (GPA estimator, subnet calculator, logic gate simulator).</p>
+      <p><sub><b>Stack:</b> <code>React</code> · <code>PWA</code> · <code>Tailwind CSS</code> · <code>JavaScript</code></sub></p>
+      <a href="https://dsehub.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎮 <a href="https://havocgaming.gt.tc/" target="_blank">Havoc Gaming Website</a></h4>
+      <p><sub><code>GAMING WEB APP</code> · <code>2026</code></sub></p>
+      <p>High-performance esports gaming platform featuring a dark neon glassmorphism UI, real-time match tracking, Supabase user authentication, and interactive esports tournament &amp; news feeds.</p>
       <p><sub><b>Stack:</b> <code>Next.js</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Tailwind CSS</code></sub></p>
       <a href="https://havocgaming.gt.tc/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
       <a href="https://github.com/epunmanula/Havoc-Gaming-Website" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
     </td>
+  </tr>
+</table>
+
+<br/>
+
+#### 🏢 Commercial & Client Web Platforms
+
+<table width="100%">
+  <tr>
     <td width="50%" valign="top">
-      <h4>🏋️ <a href="https://oxyfitness.gt.tc/" target="_blank">Oxy Fitness Gym Platform</a></h4>
-      <p>Modern fitness club web portal featuring secure member authentication, class scheduling, and an interactive user dashboard.</p>
+      <h4>❄️ <a href="https://www.janakaac.lk/" target="_blank">Janaka Auto AC — Automotive Climate Platform</a></h4>
+      <p><sub><code>CLIENT WEB APP</code> · <code>2026</code></sub></p>
+      <p>Commercial web platform for Janaka Auto AC (Gampaha, Sri Lanka) featuring an interactive service showcase, automated appointment inquiry workflow, refrigerant diagnostics guide, and interactive location map.</p>
+      <p><sub><b>Stack:</b> <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code> · <code>SEO</code></sub></p>
+      <a href="https://www.janakaac.lk/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula/janaka-ac-newweb" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏋️ <a href="https://oxyfitness.gt.tc/" target="_blank">Oxy Fitness</a></h4>
+      <p><sub><code>FITNESS WEB APP</code> · <code>2026</code></sub></p>
+      <p>Dynamic fitness club web platform developed with a custom PHP backend and MySQL database, delivering secure authentication, seamless API integrations, class scheduling, and an interactive user dashboard.</p>
       <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>JavaScript</code> · <code>CSS3</code></sub></p>
       <a href="https://oxyfitness.gt.tc/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
       <a href="https://github.com/epunmanula/oxy-fitness-gym-web" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
@@ -50,102 +95,114 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎟️ <a href="https://epunmanula.com/projects" target="_blank">UMSL Tickets Platform</a></h4>
-      <p>Full-stack online event ticketing platform with real-time seat reservation, admin portal, and mobile-first checkout.</p>
-      <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>JavaScript</code> · <code>Bootstrap</code></sub></p>
-      <a href="https://epunmanula.com/projects" target="_blank"><img src="https://img.shields.io/badge/Case_Study-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Case Study" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
+      <h4>🎟️ <a href="https://umsltickets.online/" target="_blank">UMSL Tickets — Online Event Ticketing</a></h4>
+      <p><sub><code>TICKETING PLATFORM</code> · <code>2025</code></sub></p>
+      <p>Full-stack online event ticket booking system with real-time seat tracking, MySQL database queries, admin management dashboard, and mobile-first responsive checkout.</p>
+      <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>JavaScript</code> · <code>CSS3</code> · <code>Bootstrap</code></sub></p>
+      <a href="https://umsltickets.online/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
     </td>
     <td width="50%" valign="top">
-      <h4>🏢 <a href="https://epunmanula.com/projects" target="_blank">TechSet Solutions</a></h4>
-      <p>Corporate tech solutions web application with responsive dark aesthetics, automated contact workflow, and SEO optimization.</p>
-      <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>HTML5</code> · <code>CSS3</code></sub></p>
-      <a href="https://epunmanula.com/projects" target="_blank"><img src="https://img.shields.io/badge/Case_Study-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Case Study" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
+      <h4>🏢 <a href="https://techseteka.gt.tc/" target="_blank">TechSet — Business Solutions Platform</a></h4>
+      <p><sub><code>BUSINESS SITE</code> · <code>2024</code></sub></p>
+      <p>Custom PHP backend solution engineered for corporate branding, service request handling, interactive contact workflows, SEO optimization, and high-contrast dark UI aesthetics.</p>
+      <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code></sub></p>
+      <a href="https://techseteka.gt.tc/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
     </td>
   </tr>
 </table>
 
 <br/>
 
-#### 🧩 Browser Extensions & Web Tools
+#### 🏎️ 3D Games, Client-Side AI & Cross-Platform Apps
+
+<table width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🏎️ <a href="https://cargame.emmelabs.tech/" target="_blank">EmmE Racing — Offline-First 3D Street Racing Game</a></h4>
+      <p><sub><code>3D WEBGL RACING PWA</code> · <code>2026</code> · <code>EMME LABS</code></sub></p>
+      <p>Offline-first 3D street racing Progressive Web App built to race against three distinct AI rivals across 5 circuits (<i>Nightfall City</i>, <i>Coastline</i>, <i>Dragon Peak</i>, <i>Dust Run</i>, and <i>Iron District</i>). Features 6 tunable cars (<i>Ferrari 458 Italia</i>, <i>Vanta S2</i>, <i>Kiru D7</i>, <i>Corsa RT</i>, <i>Aurel V12</i>, <i>Meridian GT</i>) with custom paint finishes, drift &amp; slip physics, nitro boost, checkpoint/lap timing, and procedural Web Audio engine synthesis.</p>
+      <p><sub><b>Stack:</b> <code>Three.js</code> · <code>WebGL</code> · <code>TypeScript</code> · <code>PWA / Service Worker</code> · <code>Web Audio API</code></sub></p>
+      <a href="https://cargame.emmelabs.tech/" target="_blank"><img src="https://img.shields.io/badge/Play_Game-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Play Game" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://mhabitracker.xo.je" target="_blank">MHabit Tracker</a></h4>
+      <p><sub><code>CROSS-PLATFORM ECOSYSTEM</code> · <code>2026</code></sub></p>
+      <p>Unified habit &amp; focus ecosystem spanning a native Web App, Windows Desktop Client (Electron), and Android App (WebView) — with daily streaks, integrated Pomodoro timer, and Chart.js Polar Area &amp; Radar insights.</p>
+      <p><sub><b>Stack:</b> <code>JavaScript</code> · <code>Chart.js</code> · <code>PHP</code> · <code>MySQL</code> · <code>Electron</code> · <code>Android WebView</code></sub></p>
+      <a href="https://mhabitracker.xo.je" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛡️ <a href="https://privacyblur.42web.io/" target="_blank">PrivacyBlur AI</a></h4>
+      <p><sub><code>CLIENT-SIDE AI WEB APP</code> · <code>2026</code></sub></p>
+      <p>Privacy-first web application that automatically detects and blurs faces in photos directly inside your browser using MediaPipe's BlazeFace AI model on WebAssembly — zero uploads, 100% local.</p>
+      <p><sub><b>Stack:</b> <code>WebAssembly</code> · <code>MediaPipe AI</code> · <code>JavaScript</code> · <code>Tailwind CSS</code></sub></p>
+      <a href="https://privacyblur.42web.io/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⏱️ <a href="https://emmefocus.gt.tc/?i=1" target="_blank">EM.Focus — Deep-Work Productivity</a></h4>
+      <p><sub><code>WEB APP</code> · <code>2025</code></sub></p>
+      <p>Minimalist, distraction-free Pomodoro productivity app engineered for deep work with customizable timers, ambient focus soundscapes, task tracking, and zero-login session storage.</p>
+      <p><sub><b>Stack:</b> <code>PHP</code> · <code>JavaScript</code> · <code>Web Audio</code> · <code>CSS3</code></sub></p>
+      <a href="https://emmefocus.gt.tc/?i=1" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula/emmefocus" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 <a href="https://github.com/epunmanula" target="_blank">EmmE Browser</a></h4>
+      <p><sub><code>DESKTOP APPLICATION</code></sub></p>
+      <p>Production-quality, Windows-first Chromium desktop browser engineered for high performance, lightweight memory usage, and built-in user privacy.</p>
+      <p><sub><b>Stack:</b> <code>Chromium</code> · <code>Node.js</code> · <code>Electron</code> · <code>C++</code></sub></p>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+#### 🧩 Browser Extensions & Web Utilities
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4>🎧 <a href="https://chromewebstore.google.com/detail/ohheeckckfhnhhhhekapdnlcebkbdnbd" target="_blank">EMME Audio EQ Extension</a></h4>
-      <p>High-fidelity 10-band Chrome audio equalizer &amp; 3D spatial enhancer using Manifest V3 Offscreen DSP across YouTube &amp; web streaming.</p>
-      <p><sub><b>Stack:</b> <code>Manifest V3</code> · <code>Web Audio API</code> · <code>JavaScript</code></sub></p>
+      <p><sub><code>CHROME EXTENSION</code> · <code>2026</code></sub></p>
+      <p>High-fidelity Chrome Audio Equalizer with a 10-band graphic EQ, Bass Boost, and 3D Spatial Enhancer built on Manifest V3 Offscreen Documents for zero-latency local DSP across YouTube, Spotify, &amp; Netflix with 9 acoustic presets.</p>
+      <p><sub><b>Stack:</b> <code>Manifest V3</code> · <code>Web Audio API</code> · <code>Chrome API</code> · <code>JavaScript</code></sub></p>
       <a href="https://chromewebstore.google.com/detail/ohheeckckfhnhhhhekapdnlcebkbdnbd" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
     </td>
     <td width="50%" valign="top">
       <h4>🌌 <a href="https://emmetabs.fwh.is/" target="_blank">EMME Tabs</a></h4>
-      <p>Cyber-glassmorphism Chrome new-tab dashboard with custom canvas audio visualizers, quick bookmarks, and productivity widgets.</p>
-      <p><sub><b>Stack:</b> <code>Chrome API</code> · <code>HTML5 Canvas</code> · <code>CSS3</code></sub></p>
+      <p><sub><code>CHROME EXTENSION</code> · <code>2026</code></sub></p>
+      <p>State-of-the-art Google Chrome new-tab extension featuring modern cyber-glassmorphism, dynamic custom canvas effects, audio visualizers, micro-interactions, and customizable productivity widgets.</p>
+      <p><sub><b>Stack:</b> <code>Manifest V3</code> · <code>HTML5 Canvas</code> · <code>JavaScript</code> · <code>CSS3</code></sub></p>
       <a href="https://emmetabs.fwh.is/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
+      <a href="https://github.com/epunmanula/EmmE-tabs" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>⏩ <a href="https://emmevideospeedmaster.page.gd/" target="_blank">Video Speed Master</a></h4>
-      <p>Precision HTML5 video playback speed controller extension with granular speed stepping and global hotkey shortcuts.</p>
+      <p><sub><code>CHROME EXTENSION</code> · <code>2025</code></sub></p>
+      <p>Lightweight HTML5 video API utility enabling precision playback speed control with granular stepping and global hotkey shortcuts across any web video platform.</p>
       <p><sub><b>Stack:</b> <code>HTML5 Video API</code> · <code>JavaScript</code> · <code>CSS3</code></sub></p>
       <a href="https://emmevideospeedmaster.page.gd/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
+      <a href="https://github.com/epunmanula/emme-video-speed-master-extension" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
     </td>
     <td width="50%" valign="top">
       <h4>📱 <a href="https://github.com/epunmanula" target="_blank">EmmE QR Scanner</a></h4>
-      <p>Fast, modern QR code scanner and generator extension for Chrome and Edge featuring zero-latency camera decoding.</p>
+      <p><sub><code>BROWSER EXTENSION</code></sub></p>
+      <p>Fast, modern QR code scanner and generator extension for Chrome and Edge featuring zero-latency camera decoding and clean export.</p>
       <p><sub><b>Stack:</b> <code>Chrome API</code> · <code>JavaScript</code> · <code>Canvas</code></sub></p>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-#### ⚡ Desktop, AI & Productivity Applications
-
-<table width="100%">
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>🌐 <a href="https://github.com/epunmanula" target="_blank">EmmE Browser</a> &nbsp;<sub><i>Flagship Desktop Project</i></sub></h4>
-      <p>Production-quality, Windows-first Chromium desktop browser engineered for high performance, lightweight memory usage, and user privacy.</p>
-      <p><sub><b>Stack:</b> <code>Chromium</code> · <code>Node.js</code> · <code>Electron</code> · <code>C++</code></sub></p>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://privacyblur.42web.io/" target="_blank">PrivacyBlur AI</a></h4>
-      <p>Privacy-first browser utility that detects and blurs faces locally in real time using client-side WebAssembly BlazeFace AI.</p>
-      <p><sub><b>Stack:</b> <code>Wasm</code> · <code>BlazeFace AI</code> · <code>JavaScript</code></sub></p>
-      <a href="https://privacyblur.42web.io/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📊 <a href="https://mhabitracker.xo.je" target="_blank">MHabit Tracker</a></h4>
-      <p>Unified habit formation &amp; focus ecosystem operating smoothly across Web, Desktop (Electron), and Android WebView.</p>
-      <p><sub><b>Stack:</b> <code>Electron</code> · <code>JavaScript</code> · <code>Android WebView</code></sub></p>
-      <a href="https://mhabitracker.xo.je" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⏱️ <a href="https://emmefocus.gt.tc/?i=1" target="_blank">EM.Focus Productivity</a></h4>
-      <p>Minimalist, distraction-free Pomodoro deep-work timer featuring ambient soundscapes and session progress analytics.</p>
-      <p><sub><b>Stack:</b> <code>PHP</code> · <code>JavaScript</code> · <code>Web Audio</code></sub></p>
-      <a href="https://emmefocus.gt.tc/?i=1" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula/emmefocus" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎓 <a href="https://github.com/epunmanula" target="_blank">NIBM DSE Academic Hub</a></h4>
-      <p>Comprehensive academic portal and Android companion app providing lecture tools, schedule sync, and software engineering utilities.</p>
-      <p><sub><b>Stack:</b> <code>React</code> · <code>Android</code> · <code>REST API</code></sub></p>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="GitHub" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
     </td>
   </tr>
 </table>
@@ -153,7 +210,7 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
 <br/>
 
 <div align="center">
-  <a href="https://epunmanula.com/projects" target="_blank"><img src="https://img.shields.io/badge/Explore_Full_Portfolio-epunmanula.com/projects-1DB954?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Full Portfolio" /></a>
+  <a href="https://www.epunmanula.com/projects" target="_blank"><img src="https://img.shields.io/badge/Explore_Full_Portfolio-epunmanula.com/projects-1DB954?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Full Portfolio" /></a>
   <a href="https://github.com/epunmanula?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/View_All_Repositories-GitHub-000000?style=for-the-badge&logo=github&logoColor=1DB954" alt="View All Repositories" /></a>
 </div>
 
