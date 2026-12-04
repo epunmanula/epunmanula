@@ -27,9 +27,9 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
 
 ### 🚀 Featured Engineering Solutions & Projects
 
-<p>A curated showcase of my production web platforms, live streaming &amp; academic ecosystems, 3D browser games, Chrome extensions, desktop software, and client-side AI utilities.</p>
+<p>A curated showcase of my production web platforms, live streaming &amp; academic ecosystems, 3D browser games, client-side AI utilities, and Chrome extensions.</p>
 
-#### 🚀 Flagship Platforms & Streaming Ecosystems
+#### 🚀 Full-Stack, Streaming & Client Web Platforms
 
 <table width="100%">
   <tr>
@@ -68,13 +68,6 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
       <a href="https://github.com/epunmanula/Havoc-Gaming-Website" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
     </td>
   </tr>
-</table>
-
-<br/>
-
-#### 🏢 Commercial & Client Web Platforms
-
-<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4>❄️ <a href="https://www.janakaac.lk/" target="_blank">Janaka Auto AC — Automotive Climate Platform</a></h4>
@@ -93,24 +86,6 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
       <a href="https://github.com/epunmanula/oxy-fitness-gym-web" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎟️ <a href="https://umsltickets.online/" target="_blank">UMSL Tickets — Online Event Ticketing</a></h4>
-      <p><sub><code>TICKETING PLATFORM</code> · <code>2025</code></sub></p>
-      <p>Full-stack online event ticket booking system with real-time seat tracking, MySQL database queries, admin management dashboard, and mobile-first responsive checkout.</p>
-      <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>JavaScript</code> · <code>CSS3</code> · <code>Bootstrap</code></sub></p>
-      <a href="https://umsltickets.online/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏢 <a href="https://techseteka.gt.tc/" target="_blank">TechSet — Business Solutions Platform</a></h4>
-      <p><sub><code>BUSINESS SITE</code> · <code>2024</code></sub></p>
-      <p>Custom PHP backend solution engineered for corporate branding, service request handling, interactive contact workflows, SEO optimization, and high-contrast dark UI aesthetics.</p>
-      <p><sub><b>Stack:</b> <code>PHP</code> · <code>MySQL</code> · <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code></sub></p>
-      <a href="https://techseteka.gt.tc/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
-    </td>
-  </tr>
 </table>
 
 <br/>
@@ -119,22 +94,12 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
 
 <table width="100%">
   <tr>
-    <td colspan="2" valign="top">
-      <h4>🏎️ <a href="https://cargame.emmelabs.tech/" target="_blank">EmmE Racing — Offline-First 3D Street Racing Game</a></h4>
-      <p><sub><code>3D WEBGL RACING PWA</code> · <code>2026</code> · <code>EMME LABS</code></sub></p>
-      <p>Offline-first 3D street racing Progressive Web App built to race against three distinct AI rivals across 5 circuits (<i>Nightfall City</i>, <i>Coastline</i>, <i>Dragon Peak</i>, <i>Dust Run</i>, and <i>Iron District</i>). Features 6 tunable cars (<i>Ferrari 458 Italia</i>, <i>Vanta S2</i>, <i>Kiru D7</i>, <i>Corsa RT</i>, <i>Aurel V12</i>, <i>Meridian GT</i>) with custom paint finishes, drift &amp; slip physics, nitro boost, checkpoint/lap timing, and procedural Web Audio engine synthesis.</p>
-      <p><sub><b>Stack:</b> <code>Three.js</code> · <code>WebGL</code> · <code>TypeScript</code> · <code>PWA / Service Worker</code> · <code>Web Audio API</code></sub></p>
-      <a href="https://cargame.emmelabs.tech/" target="_blank"><img src="https://img.shields.io/badge/Play_Game-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Play Game" /></a>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4>📊 <a href="https://mhabitracker.xo.je" target="_blank">MHabit Tracker</a></h4>
-      <p><sub><code>CROSS-PLATFORM ECOSYSTEM</code> · <code>2026</code></sub></p>
-      <p>Unified habit &amp; focus ecosystem spanning a native Web App, Windows Desktop Client (Electron), and Android App (WebView) — with daily streaks, integrated Pomodoro timer, and Chart.js Polar Area &amp; Radar insights.</p>
-      <p><sub><b>Stack:</b> <code>JavaScript</code> · <code>Chart.js</code> · <code>PHP</code> · <code>MySQL</code> · <code>Electron</code> · <code>Android WebView</code></sub></p>
-      <a href="https://mhabitracker.xo.je" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <h4>🏎️ <a href="https://cargame.emmelabs.tech/" target="_blank">EmmE Racing — 3D Street Racing PWA</a></h4>
+      <p><sub><code>3D WEBGL GAME</code> · <code>2026</code> · <code>EMME LABS</code></sub></p>
+      <p>Offline-first 3D street racing PWA against 3 AI rivals across 5 circuits (<i>Nightfall City</i>, <i>Coastline</i>, <i>Dragon Peak</i>, <i>Dust Run</i>, <i>Iron District</i>) with 6 cars (<i>Ferrari 458 Italia</i>, <i>Vanta S2</i>, <i>Kiru D7</i>, <i>Corsa RT</i>, <i>Aurel V12</i>, <i>Meridian GT</i>), drift physics, nitro boost, and Web Audio synthesis.</p>
+      <p><sub><b>Stack:</b> <code>Three.js</code> · <code>WebGL</code> · <code>TypeScript</code> · <code>PWA</code> · <code>Web Audio API</code></sub></p>
+      <a href="https://cargame.emmelabs.tech/" target="_blank"><img src="https://img.shields.io/badge/Play_Game-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Play Game" /></a>
       <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
     </td>
     <td width="50%" valign="top">
@@ -148,19 +113,20 @@ Welcome to my digital workspace! I'm **Epun Manula**, a Computer Science Undergr
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>📊 <a href="https://mhabitracker.xo.je" target="_blank">MHabit Tracker</a></h4>
+      <p><sub><code>CROSS-PLATFORM ECOSYSTEM</code> · <code>2026</code></sub></p>
+      <p>Unified habit &amp; focus ecosystem spanning a native Web App, Windows Desktop Client (Electron), and Android App (WebView) — with daily streaks, integrated Pomodoro timer, and Chart.js Polar Area &amp; Radar insights.</p>
+      <p><sub><b>Stack:</b> <code>JavaScript</code> · <code>Chart.js</code> · <code>PHP</code> · <code>MySQL</code> · <code>Electron</code> · <code>Android WebView</code></sub></p>
+      <a href="https://mhabitracker.xo.je" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h4>⏱️ <a href="https://emmefocus.gt.tc/?i=1" target="_blank">EM.Focus — Deep-Work Productivity</a></h4>
       <p><sub><code>WEB APP</code> · <code>2025</code></sub></p>
       <p>Minimalist, distraction-free Pomodoro productivity app engineered for deep work with customizable timers, ambient focus soundscapes, task tracking, and zero-login session storage.</p>
       <p><sub><b>Stack:</b> <code>PHP</code> · <code>JavaScript</code> · <code>Web Audio</code> · <code>CSS3</code></sub></p>
       <a href="https://emmefocus.gt.tc/?i=1" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-1DB954?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
       <a href="https://github.com/epunmanula/emmefocus" target="_blank"><img src="https://img.shields.io/badge/Source_Code-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Source Code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/epunmanula" target="_blank">EmmE Browser</a></h4>
-      <p><sub><code>DESKTOP APPLICATION</code></sub></p>
-      <p>Production-quality, Windows-first Chromium desktop browser engineered for high performance, lightweight memory usage, and built-in user privacy.</p>
-      <p><sub><b>Stack:</b> <code>Chromium</code> · <code>Node.js</code> · <code>Electron</code> · <code>C++</code></sub></p>
-      <a href="https://github.com/epunmanula" target="_blank"><img src="https://img.shields.io/badge/Repository-0D1117?style=flat-square&logo=github&logoColor=1DB954" alt="Repository" /></a>
     </td>
   </tr>
 </table>
